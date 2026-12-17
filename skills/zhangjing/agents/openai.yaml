@@ -1,0 +1,4 @@
+interface:
+  display_name: "章镜 · 小说与短剧"
+  short_description: "写中文连载小说，追踪角色知情与伏笔，再把章节改编成可计时的竖屏分镜"
+  default_prompt: "用 $zhangjing 把我的故事写成第一章，再改成一集 60 秒的竖屏短剧，列出每个镜头的时间和声音。"
